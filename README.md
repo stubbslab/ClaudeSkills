@@ -7,6 +7,7 @@ A collection of reusable skills for [Claude Code](https://docs.anthropic.com/en/
 | Skill | Description | Invocation | Context |
 |-------|-------------|------------|---------|
 | **arXiv** | Fetch today's new astro-ph papers from arXiv and produce an HTML summary table, prioritizing dark energy, flux calibration, and AI/ML papers. | `/arXiv` | Forked subagent |
+| **latexify** | Convert images of handwritten notes (PNG, JPG, PDF) into LaTeX source code and compiled PDF output. | `/latexify [-h] [-t] [-o <output>] [file1 file2 ...]` | Inline |
 | **newskill** | Interactively create a new Claude Code skill through conversation. Gathers requirements, then iteratively drafts and refines the skill with user feedback. | `/newskill [skill-name]` | Inline |
 
 ## How to Install a Skill
